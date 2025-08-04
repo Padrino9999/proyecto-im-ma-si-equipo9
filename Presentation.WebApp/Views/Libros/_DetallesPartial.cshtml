@@ -1,0 +1,31 @@
+@model Domain.IM253E09Libro
+
+
+<div class="container py-3">
+        <h5>Detalles del Libro</h5>
+
+    <div class="row g-3 mt-2">
+                <div class="col-md-4">
+            <label class="form-label"><strong>Autor:</strong></label>
+            <p>@Model.Autor</p>
+        </div>
+
+                <div class="col-md-4">
+            <label class="form-label"><strong>Editorial:</strong></label>
+            <p>@Model.Editorial</p>
+        </div>
+
+                <div class="col-md-4">
+            <label class="form-label"><strong>ISBN:</strong></label>
+            <p>@Model.ISBN</p>
+        </div>
+
+                @if (!string.IsNullOrEmpty(Model.Foto))
+        {
+            <div class="col-md-4">
+                <label class="form-label"><strong>Portada:</strong></label>
+                <img src="@Model.Foto" alt="Portada del libro" class="img-fluid" />
+            </div>
+        }
+    </div>
+</div>
